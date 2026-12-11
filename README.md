@@ -105,8 +105,8 @@ screens and server routes:
   under its cap. The payer list always comes from chain events, never
   from the request.
 
-Screenshots of the local run are attached to the DoraHacks submission
-(the PNG files are kept out of this repo snapshot).
+Screenshots of the local run live in `screenshots/`, and a captioned
+walkthrough video is at `demo.mp4`.
 
 ## Run it
 
