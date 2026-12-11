@@ -1,0 +1,22 @@
+{
+  "warikan": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+  "token": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "httpPath": true,
+  "flows": {
+    "funded": {
+      "createSession": "0x358a2348da239584038075e0e37129a32edbf4c60a158f2db2e6c2c3f892852a",
+      "gaslessPayment": "0xf463b11f6e5a0037cf979a087f0080b191d9ecded61bf63970c655da5781be09",
+      "standardPayment": "0x14a554c85298577993ed0956bc72f0d2c009536dd6a0828f70a9d4c811ae3022",
+      "withdraw": "0x7de06ee6cec4b2ab8ff2553264406a316d4e5c1e5479f73bc65c61b29622d09e"
+    },
+    "missed": {
+      "createSession": "0xa5cb1e83ddebce79f63f612f46a4fdc87ed165fd797d85e242365fa82232dad2",
+      "gaslessPayment1": "0x84c38811b1e5297f2b97e39a1522dd92098484f91d5ef9a6ba43063062e83e92",
+      "gaslessPayment2": "0xab89990204beefee8fdca5b7e9d8da943aa1b1672febdb3c7f276c556b8873a3",
+      "grantAgentKeyCapped": "0x2a5b8391e7bac9c907445192ae5393bd65168f1489a487cec0197c2c03954c43",
+      "agentSweepCapped": "0xaad4357b42566a1bcd42023c576f483b8bc9989fa1d0c9ef74d6bbbfab31e342",
+      "regrantAgentKey": "0x47934783d44b8c2569a7109eab0e63eaea43bc1c91c229fcec4a6491681c308e",
+      "agentSweepFinal": "0xe1b95b3afb03239a90ceb9537795363c02280147ed9fd38095fd3247f3c52a54"
+    }
+  }
+}

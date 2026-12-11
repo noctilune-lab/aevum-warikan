@@ -1,0 +1,12 @@
+node_modules/
+artifacts/
+cache/
+typechain-types/
+.env
+.env.local
+.next/
+next-env.d.ts
+*.tsbuildinfo
+deployments/local.json
+deployments/e2e-local-evidence.json
+.DS_Store

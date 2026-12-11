@@ -1,0 +1,40 @@
+{
+  "name": "aevum-warikan",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent-chaired bill splitting (warikan) collection app on QDay Aevum testnet: EIP-3009 gasless payments + scoped agent session keys for automatic refunds.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "check-network": "hardhat run scripts/check-network.ts --network aevum",
+    "deploy:aevum": "hardhat run scripts/deploy.ts --network aevum",
+    "node:local": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy-local.ts --network localhost",
+    "e2e:local": "hardhat run scripts/e2e-local.ts --network localhost",
+    "dev": "pnpm --filter web dev",
+    "build:web": "pnpm --filter web build",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "packageManager": "pnpm@10.8.1",
+  "pnpm": {
+    "overrides": {
+      "@base-org/account": "2.2.0",
+      "ws@>=8.0.0 <8.21.0": "^8.21.0"
+    },
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10",
+    "hardhat": "^2.30.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.0.2"
+  }
+}
